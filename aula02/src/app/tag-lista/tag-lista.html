@@ -1,0 +1,35 @@
+<p>Esta é a tag lista</p>
+<p>Temos 2 tipos</p>
+<p>Lista S/ ordem Estática</p>
+
+<ul>
+    <li>linha 01</li>
+    <li>linha 02</li>
+    <li>linha 03</li>
+</ul>
+
+<p>Lista Ordenada Estática</p>
+
+<ol>
+    <li>linha 01</li>
+    <li>linha 02</li>
+    <li>linha 03</li>
+</ol>
+
+<!-- renderizar valores no html -->
+<p>Esta é a minha variável: {{this.minhaString}} </p>
+
+<p><strong>Lista não ordenada Dinâmica</strong></p>
+<ul>
+    <!-- Aqui começa o for -->
+    @for (item of this.meuArray; track item) {
+        <li> {{item}} </li>
+    }
+</ul>
+
+<ol>
+    @for (data of this.meuArrayJs; track $index) {
+        <li> {{$index }}, "" {{data}}</li>
+    }
+
+</ol>
