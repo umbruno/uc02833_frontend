@@ -1,0 +1,29 @@
+.avatar-container {
+    display: flex;
+    align-items: center;
+    gap: 10px
+
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background:rgba(0, 0, 0, 0.1);/*rgb alfa*/
+}
+
+.avatar:hover {
+    background:rgba(81, 82, 76, 0.1) ; /*rgb alfa*/
+}
+
+.name {
+    color:bisque;
+    font: size 0.9rem;
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5%;
+}
