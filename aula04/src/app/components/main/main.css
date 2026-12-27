@@ -1,0 +1,23 @@
+.main {
+    /*width: auto;*/
+    width: 100% - 20px;
+    min-height: 80vh;
+    padding: 20px; /* espaços entre o conteúdo e as bordas */
+    background-color: rgba(16, 13, 17, 0.3); 
+}
+@media(max-width: 768px) {
+    .main {
+        width: 100%;
+        /*padding: 10px;*/
+    }
+
+}
+
+@media(max-width: 480px) {
+    .main {
+        width: 100%;
+        /*padding: 5px;*/
+        text-align: center;
+    }
+
+}

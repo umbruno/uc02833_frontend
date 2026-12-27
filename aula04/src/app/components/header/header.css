@@ -1,16 +1,17 @@
 .header {
     min-height: 20vh;
     width: 100%;
-    background-color: rgba(60,55,12,1);
+    background-color: rgba(60,100,12,1);
     display: flex; /*inicia o container flex*/
     align-items: center; /*alinha ao centro*/
-    padding:0 20px /*margens gerais. 1º valor: horionzatais, 2º valor: verticais*/
+    /*padding:0 20px /*margens gerais. 1º valor: horionzatais, 2º valor: verticais -- padding é o padrão antigo, com flex é a linha de baixo*/
+    justify-content: space-around; /*distribui os elementos dentro do container flex*/
 }
 
 .nav {
     display: flex;
-    width: 100%;
-    justify-content: space-around;
+    width: 95%;
+    justify-content: space-between;
     align-items: center;
 }
 
